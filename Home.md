@@ -6,3 +6,5 @@
 ![hexview](https://github.com/mtivadar/qiew/blob/master/wiki/hexview.png)
 ## Disassembly view mode
 ![disasmview](https://github.com/mtivadar/qiew/blob/master/wiki/disasmview.png)
+
+Powered by: Python, Qt, distorm, Terminus font
