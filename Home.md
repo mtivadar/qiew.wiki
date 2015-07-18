@@ -61,7 +61,7 @@
   * Bootsector plugin
     * partition table is highlighted
 
- ## Text Selection
+## Text Selection
    
   In every plugin if text is selected, it will be also highlighted all occurrences of current selection
 
