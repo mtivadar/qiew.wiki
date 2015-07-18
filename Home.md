@@ -17,6 +17,13 @@
         * _Hex_ will drop text, every byte value represented as two hex digits, values separated by space. _eg '90 90 90 4d 5a'_
         * _PE_ will drop all PE files contained in selection or file
 
+
+  * Hex view mode
+    * **F6** will change column number: 1, 4, 8, 16, 32, 36, 40
+  * Disasm view mode
+    * **Enter** on a call will follow address
+    * **Esc** will return
+
   * PE
     * **F3** will change address mode between **R**elative **V**irtual **A**ddress/**V**irtual **A**ddress/**F**ile **A**ddress
     * **[** and **]** will iterate through sections
@@ -53,10 +60,10 @@
 
 ## Highlights
   * PE plugin
-    * _MZ_, _PE\x00\x00_ are highlighted
-    * ASCII text is highlighted
-    * WIDECHAR(ascii) text is highlighted
+    * All occurrences of _MZ_, _PE\x00\x00_ are highlighted
+    * ASCII text and widechar ascii are highlighted
     * call [IAT] instructions are also highlighted
+    * _IAT_ and _overlay_ is also highlited
 
   * Bootsector plugin
     * partition table is highlighted
