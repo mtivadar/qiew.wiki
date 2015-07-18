@@ -71,13 +71,13 @@
 
 ## Highlights
   * PE plugin
-    * All occurrences of _MZ_, _PE\x00\x00_ are highlighted
-    * ASCII text and widechar ascii are highlighted
-    * call [IAT] instructions are also highlighted
-    * _IAT_ and _overlay_ is also highlited
+    * All occurrences of _MZ_, _PE\x00\x00_
+    * ASCII text and widechar ascii
+    * call [IAT] instructions
+    * _IAT_ and _overlay_
 
   * Bootsector plugin
-    * partition table is highlighted
+    * partition table
 
 ## Text Selection
    
