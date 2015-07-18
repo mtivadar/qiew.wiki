@@ -49,7 +49,7 @@
 
   * Binary
 
-   This plugin will load the file if no other plugin recognizes file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
+   This plugin will load the file if no other plugin recognizes the file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
 
 ## Highlights
   * PE plugin
