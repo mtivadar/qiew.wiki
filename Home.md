@@ -21,7 +21,7 @@
   * Hex view mode
     * **F6** will change column number: 1, 4, 8, 16, 32, 36, 40
   * Disasm view mode
-    * **Enter** on a call will follow address
+    * **Enter** on a call/branch will follow address
     * **Esc** will return
 
   * PE
