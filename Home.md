@@ -1,5 +1,5 @@
 # Qiew hex editor, PE file viewer
-## Keys
+## Functions
   * Main window
     * **TAB** will change view mode
     * **F2** switch between view/edit mode
@@ -46,6 +46,25 @@
     * **[** and **]** iterates through partitions
     * **ALT+g** opens/closes _go to_ window
       * MemAddress/FileAddress values are possible
+
+  * Binary
+
+   This plugin will load the file if no other plugin recognizes file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
+
+## Highlights
+  * PE plugin
+    * _MZ_, _PE\x00\x00_ are highlighted
+    * ASCII text is highlighted
+    * WIDECHAR(ascii) text is highlighted
+    * call [IAT] instructions are also highlighted
+
+  * Bootsector plugin
+    * partition table is highlighted
+
+ ## Text Selection
+   
+  In every plugin if text is selected, it will be also highlighted all occurrences of current selection
+
 
 
 ## Binary view mode
