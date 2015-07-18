@@ -31,6 +31,7 @@
 
   * Hex view mode
     * **F6** will change column number: 1, 4, 8, 16, 32, 36, 40
+    * In _Edit mode_ **ALT+[0-9a-f]** will edit whole selection, if you want to fill a block with same byte. If _ALT_ is not pressed, current byte is edited, high nibble and low nibble
   * Disasm view mode
     * **Enter** on a call/branch will follow address
     * **Esc** will return
