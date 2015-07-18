@@ -1,4 +1,15 @@
-# Qiew hex editor, PE file viewer
+# Qiew hex editor, format file viewer
+
+## Available formats
+  * PE (Portable executable) file format
+  * Boot sector format
+  * Binary (default)
+
+## View modes
+  * Binary view mode
+  * Hex view mode
+  * Disassembler view mode
+
 ## Functions
   * Main window
     * **TAB** will change view mode
@@ -24,7 +35,7 @@
     * **Enter** on a call/branch will follow address
     * **Esc** will return
 
-  * PE
+  * PE plugin
     * **F3** will change address mode between **R**elative **V**irtual **A**ddress/**V**irtual **A**ddress/**F**ile **A**ddress
     * **[** and **]** will iterate through sections
     * **0** will jump to overlay if present
@@ -47,14 +58,14 @@
     * **ALT+v** opens/closes version info view
     * **ALT+f** closes the window
    
-  * BootSector
+  * BootSector plugin
     * **F3** will change address mode between File Address and Memory Address. The latter will consider that code starts at 0x7c00
     * **ALT+p** opens/closes partition table view
     * **[** and **]** iterates through partitions
     * **ALT+g** opens/closes _go to_ window
       * MemAddress/FileAddress values are possible
 
-  * Binary
+  * Binary plugin
 
    This plugin will load the file if no other plugin recognizes the file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
 
