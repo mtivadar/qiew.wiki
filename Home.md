@@ -16,10 +16,10 @@
     * **F2** switch between view/edit mode
     * SHIFT + arrows will begin selection, also works with PageUp/PageDown
     * CTRL + arrows will scroll vertically/horizontally with one line
-    * CTRL + End will go to the end of the file
-    * CTRL + Home will go to the beginning of the file
-    * End will go to the end of the page
-    * Home will go to the beginning of the page
+    * **CTRL+End** will go to the end of the file
+    * **CTRL+Home** will go to the beginning of the file
+    * **End** will go to the end of the page
+    * **Home** will go to the beginning of the page
     * **s** will jump over bytes of same value
     * **e** will go to next qword of value 0
     * **/** opens search window
