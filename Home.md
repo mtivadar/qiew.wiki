@@ -85,6 +85,7 @@ hex number 0x1234ab..., or decimal number. If _key_ cannot be validated, edit bo
     * key can be string or written as hex bytes
   * aes
     * _key_ must be 16/24/32 bytes, _iv_ must be 16 bytes. Both can be written as string or hex bytes
+    * encrypted/decrypted text will be multiple of 16 bytes
 
 ## Highlights
   * PE plugin
