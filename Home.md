@@ -25,6 +25,7 @@
     * **/** opens search window
     * **n** search next
     * **b** search previous
+    * **Shift+F4** opens encrypt/decrypt window
     * **F10** opens dropper window. Dropped bytes are saved in same file name + '.drop' suffix
       * **From** current selected text or whole file
       * **Type** specifies what to drop
@@ -73,6 +74,15 @@
   * Binary plugin
 
    This plugin will load the file if no other plugin recognizes the file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
+
+## Encrypt/Decrypt
+Performs encoding/decoding for current text selection
+  * basic
+    * ROL/ROR/XOR/ADD/SUB are supported with also the same operation possible on key
+  * rc4
+    * key can be string or written as hex bytes
+  * aes
+    * _key_ must be 16/24/32 bytes, _iv_ must be 16 bytes. Both can be written as string or hex bytes
 
 ## Highlights
   * PE plugin
