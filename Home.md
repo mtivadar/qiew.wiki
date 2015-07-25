@@ -14,8 +14,8 @@
   * Main window
     * **TAB** will change view mode
     * **F2** switch between view/edit mode
-    * SHIFT + arrows will begin selection, also works with PageUp/PageDown
-    * CTRL + arrows will scroll vertically/horizontally with one line
+    * **Shift + arrows** will begin selection, also works with PageUp/PageDown
+    * **Ctrl + arrows** will scroll vertically/horizontally with one line
     * **CTRL+End** will go to the end of the file
     * **CTRL+Home** will go to the beginning of the file
     * **End** will go to the end of the page
