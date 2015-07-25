@@ -76,9 +76,11 @@
    This plugin will load the file if no other plugin recognizes the file format. _Go to, text selection, dropper_ are available, also _jump over same values with 's'_.
 
 ## Encrypt/Decrypt
-Performs encoding/decoding for current text selection
+Performs encoding/decoding for current text selection. _Key_ can be written as hex stream (00 aa b1 c2 ...), or
+hex number 0x1234ab..., or decimal number. If _key_ cannot be validated, edit box will turn yellow.
   * basic
-    * ROL/ROR/XOR/ADD/SUB are supported with also the same operation possible on key
+    * ROL/ROR/XOR/ADD/SUB are supported, same operations are possible on key which will be performed on every step
+    * bytes can be skipped on every step
   * rc4
     * key can be string or written as hex bytes
   * aes
