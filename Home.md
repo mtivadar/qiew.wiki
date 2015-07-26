@@ -93,6 +93,7 @@ hex number 0x1234ab..., or decimal number. If _key_ cannot be validated, edit bo
     * ASCII text and widechar ascii
     * call [IAT] instructions
     * _IAT_ and _overlay_
+    * 30 bytes from entry point are highlighted
 
   * Bootsector plugin
     * partition table
