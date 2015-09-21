@@ -111,4 +111,4 @@ hex number 0x1234ab..., or decimal number. If _key_ cannot be validated, edit bo
 ## Disassembly view mode
 ![disasmview](https://github.com/mtivadar/qiew/blob/master/wiki/disasmview.png)
 
-Powered by: Python, Qt4, Terminus font, pefile, distorm
+Powered by: Python, Qt4, Terminus font, pefile, Capstone
